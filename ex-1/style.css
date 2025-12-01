@@ -4,4 +4,35 @@
   margin: 0;
 }
 
-/* Start coding here */
+:root {
+  --Branding-Color: #ff7f50;
+  --Secondary-Color: cornsilk;
+  --Highlight-Color: #d2691e;
+  --Muted-Color: #a9a9a9;
+  --Level1-margin: 1px;
+  --Level2-margin: 5px;
+  --Level3-margin: 10px;
+  --LEvel4-margin: 15px;
+  --Level5-margin: 20px;
+  --Level1-padding: 1px;
+  --Level2-padding: 5px;
+  --Level3-padding: 10px;
+  --Level4-padding: 15px;
+  --Level5-padding: 20px;
+  --small-size: 12px;
+  --Medium-size: 16px;
+  --Large-size: 20px;
+  --ExtraLarge-size: 30px;
+  --DoubleExtraLarge: 50px;
+  --TripleExtraLarge: 100px;
+}
+
+.introduction {
+  padding: var(--Level5-padding);
+  background-color: var(--Secondary-Color);
+}
+
+h1 {
+  color: var(--Branding-Color);
+  font-size: var(--TripleExtraLarge);
+}
